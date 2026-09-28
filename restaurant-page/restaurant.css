@@ -1,0 +1,23 @@
+.socials{
+    display: flex;
+    gap: 15px;
+}
+
+.socials a{
+    color: black;
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+    text-decoration: none;
+    color: rgb(59, 111, 252);
+}
+.socials i{
+    font-size: 20px;
+}
+.socials a:hover{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid white;
+}
