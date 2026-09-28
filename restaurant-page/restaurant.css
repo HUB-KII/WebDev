@@ -1,23 +1,59 @@
-.socials{
-    display: flex;
-    gap: 15px;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
 }
 
-.socials a{
-    color: black;
-    font-size: 1.5rem;
-    transition: color 0.3s ease;
+body{
+    background: #050505;
+    color: #f5f1e8
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.6;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+a{
+    color: inherit;
     text-decoration: none;
-    color: rgb(59, 111, 252);
 }
-.socials i{
-    font-size: 20px;
+button{
+    font: inherit;
 }
-.socials a:hover{
+
+ul{
+    list-style: none;
+}
+
+/*Header Styles*/
+header{
+    width: 100%;
+    padding: 20px 5%;
     display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 40px;
-    height: 40px;
-    border: 1px solid white;
+    justify-content: space-between;
+    border-bottom: 1px solid #222;
+    background: #050505;
+}
+
+header h2{
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+header nav ul{
+    display: flex;
+    gap: 25px;
+}
+
+header nav a{
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+    transition: color 0.3s ease;
+    color: #ddd;
 }
