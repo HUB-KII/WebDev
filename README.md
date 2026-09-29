@@ -14,6 +14,7 @@ Every development project is organized cleanly into its own dedicated subdirecto
 * 🛍️ **[product_landing/](./product_landing/)** - A sleek, high-conversion landing page layout designed to highlight premium product features and specification matrices.
 * 📚 **[webdev_docs/](./webdev_docs/)** - A comprehensive technical documentation interface outlining foundational core pillars of HTML5, CSS layout syntax mechanics, Selectors, and Flexbox modules.
 * ☕ **[coffee_page/](./coffee_page)** - A coffee-themed webpage focused on practicing structured layouts, styling, and responsive page design.
+* 🍽️ **[restaurant/](./restaurant/)** - A luxury restaurant landing page built to practice responsive layouts, CSS positioning, image composition, forms, menus, reviews, and modern UI design.
 ---
 
 ## 🛠️ Technology Stack & Environment
