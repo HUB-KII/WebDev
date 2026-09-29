@@ -201,11 +201,11 @@ section p {
         margin-bottom: 20px;
 }
 
-.price{
+.price {
     display: block;
     font-family: Arial, sans-serif;
     font-size: 0.86rem;
-    pmargin-bottom: 15px;
+    margin-bottom: 15px;
 }
 
 .like-btn {
@@ -224,27 +224,443 @@ section p {
     cursor: pointer;
 }
 
+/*About section*/
+
+#about {
+    max-width: 1200px;
+    margin: auto;
+}
+
+#about h2 {
+    max-width: 400px;
+}
+
+.about-images {
+    position: relative;
+
+    width: 55%;
+    min-height: 500px;
+
+    margin: 40px 0;
+}
+
+.about-images img:first-child {
+    width: 80%;
+    height: 430px;
+
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-images img:last-child {
+    position: absolute;
+
+    width: 40%;
+    height: 220px;
+
+    object-fit: cover;
+
+    right: 0;
+    bottom: 0;
+
+    border: 8px solid #050505;
+    border-radius: 15px;
+}
+
+#about > p {
+    max-width: 500px;
+    margin-bottom: 25px;
+}
+
+#about ul {
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
+    gap: 12px;
+
+    margin-bottom: 30px;
+}
+
+#about li {
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+    color: #ccc;
+}
+
+#about li::before {
+    content: "✦";
+    color: #f28c28;
+    margin-right: 8px;
+}
+
+/*Experience section*/
+.experience {
+    background: #050505;
+}
+
+.experience > div {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+
+    align-items: center;
+}
+
+.experience h2 {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.luxury-dining-img {
+    position: relative;
+    grid-column: 1;
+    grid-row: 1 / span 3;
+
+    min-height: 500px;
+}
+
+.luxury-dining-img img:first-child {
+    width: 80%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.luxury-dining-img img:last-child {
+    position: absolute;
+
+    width: 40%;
+    height: 220px;
+
+    right: 0;
+    bottom: 0;
+
+    object-fit: cover;
+
+    border: 8px solid #050505;
+    border-radius: 15px;
+}
+
+.experience p {
+    grid-column: 2;
+    grid-row: 2;
+    max-width: 450px;
+    margin-bottom: 20px;
+}
+
+.experience .btn {
+    grid-column: 2;
+    grid-row: 3;
+    width: fit-content;
+}
+
+/*Review section*/
+
+#reviews {
+    background: #000;
+}
+
+#reviews > p {
+    max-width: 500px;
+    margin-bottom: 40px;
+}
+
+.reviews-container {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.review {
+    background: #111;
+    padding: 25px;
+
+    border: 1px solid #222;
+    border-radius: 12px;
+}
+
+.review h3 {
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+.review p {
+    font-size: 0.8rem;
+}
+
+/*Reservation*/
+
+#contact {
+    max-width: 1200px;
+    margin: auto;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url("https://resources.travellocal.com/wp/uploads/2023/01/25173107/95d786e9-08e7-40ab-841e-b742f07fca3e-ghana-food-june-2017-cover-final-1024x685.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    border-radius: 20px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+#contact h2 {
+    align-self: center;
+}
+
+#contact form {
+    background: rgba(255, 255, 255, 0.95);
+    color: #111;
+
+    padding: 30px;
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#contact label {
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+    margin-top: 8px;
+}
+
+#contact input,
+#contact select {
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    font-family: Arial, sans-serif;
+}
+
+#contact form .btn {
+    margin-top: 15px;
+}
+
+/*Footer*/
+
+footer {
+    padding: 80px 5% 30px;
+    background: #050505;
+
+    border-top: 1px solid #222;
+}
+
+footer > h2 {
+    font-size: 2.5rem;
+}
+
+footer > p {
+    color: #999;
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+}
+
+footer nav {
+    margin: 30px 0;
+}
+
+footer nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+footer nav a {
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+    color: #aaa;
+}
+
+footer nav a:hover {
+    color: #f28c28;
+}
+
+.footer-section {
+    margin: 30px 0;
+}
+
+.footer-section h3 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.footer-section address {
+    font-family: Arial, sans-serif;
+    font-style: normal;
+    color: #999;
+    font-size: 0.75rem;
+    line-height: 1.8;
+}
+
+.socials {
+    display: flex;
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.socials a {
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #444;
+    border-radius: 50%;
+
+    transition:
+        color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.socials a:hover {
+    color: #f28c28;
+    border-color: #f28c28;
+    transform: translateY(-3px);
+}
+
+footer hr {
+    border: none;
+    border-top: 1px solid #222;
+    margin: 30px 0;
+}
+/*Responsive Design*/
+
+@media (max-width: 800px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    header nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    section {
+        padding: 70px 5%;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-container img {
+        order: -1;
+        max-width: 450px;
+        margin: auto;
+    }
+
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-images {
+        width: 100%;
+    }
+
+    .experience > div {
+        grid-template-columns: 1fr;
+    }
+
+    .experience h2,
+    .experience p,
+    .experience .btn {
+        grid-column: 1;
+    }
+
+    .experience h2 {
+        grid-row: 1;
+    }
+
+    .luxury-dining-img {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .experience p {
+        grid-row: 3;
+    }
+
+    .experience .btn {
+        grid-row: 4;
+    }
+
+    .reviews-container {
+        grid-template-columns: 1fr;
+    }
+
+    #contact {
+        grid-template-columns: 1fr;
+    }
+
+    #about ul {
+        grid-template-columns: 1fr 1fr;
+    }
+}
 
 
+@media (max-width: 500px) {
 
+    header nav ul {
+        gap: 10px;
+    }
 
+    header nav a {
+        font-size: 0.65rem;
+    }
 
+    .hero-container h1 {
+        font-size: 3rem;
+    }
 
+    .about-images {
+        min-height: 350px;
+    }
 
+    .about-images img:first-child {
+        height: 300px;
+    }
 
+    .about-images img:last-child {
+        height: 150px;
+    }
 
+    .luxury-dining-img {
+        min-height: 350px;
+    }
 
+    .luxury-dining-img img:first-child {
+        height: 300px;
+    }
 
+    .luxury-dining-img img:last-child {
+        height: 150px;
+    }
 
-
-
-
-
-
-
-
-
-
+    #about ul {
+        grid-template-columns: 1fr;
+    }
+}
 
 
 
