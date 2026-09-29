@@ -9,9 +9,9 @@ html{
 
 body{
     background: #050505;
-    color: #f5f1e8
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    line-height: 1.6;
+    color: #f5f1e8;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    line-height:1.6;
 }
 
 img{
@@ -57,3 +57,145 @@ header nav a{
     transition: color 0.3s ease;
     color: #ddd;
 }
+header nav a:hover{
+    color: #f28c28;
+
+}
+
+section {
+padding: 100px 5%;
+}
+
+section h2 {
+    font-size: clamp( 2.5rem, 4vw, 4rem);
+    line-height: 1;
+    margin-bottom: 26px;
+}
+
+section p {
+    color: #aaa;
+    font-family: Arial, sans-serif;
+    font-size: 0.85rem;
+}
+
+/*Hero Section*/
+    #home {
+        min-height: 90vh;
+        padding: 70px 5%;
+        background: linear-gradient(90deg, rgba(5, 5, 5, 0.95), rgba(5, 5, 5, 0.65));
+    }
+
+    .hero-container {
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid: 50px;
+        align-items: center;
+    }
+
+    .hero-container h1 {
+        font-size: clamp( 3rem, 6vw, 6rem);
+        line-height: 0.9;
+        font-weight: 400;
+    }
+
+    #fire {
+        color: #f28c28;
+    }
+
+    .hero-container img {
+        width: 100%;
+        max-height: 550px;
+        object-fit: cover;
+        border-radius: 50px;
+        aspect-ratio: 1/1;
+        box-shadow: 0 0 50px rgba(0, 0, 0, 0.8);
+    }
+
+    .hero-container p {
+        max-width: 500px;
+        grid-column: 1;
+    }
+
+    .btn {
+        border: none;
+        background: #f28c28;
+        color: #080808;
+        padding: 12px 22px;
+        border-radius: 30px;
+        cursor: pointer;
+        font-family: Arial, sans-serif;
+        font-size: 0.85rem;
+        font-weight: bold;
+
+        transition: transform 0.3s ease;
+        background 0.3s ease;
+    }
+
+    .btn:hover {
+        background: #ffad52;
+        transform: translateY(-3px);
+    }
+
+    .hero-container h3 {
+        font-size: 1rem;
+        font-weight: 400;
+        margin-top: 15px;
+
+    }
+
+    .hero-container h3 + p{
+        font-size: 0.75rem;
+        margin-top: -5px;
+
+    }
+
+    .feature-icon {
+        color: #f28c28;
+        margin-right: 8px;
+    }
+     
+    /*Menu Section*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
