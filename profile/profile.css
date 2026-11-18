@@ -570,7 +570,7 @@ color: var(--neon-crimson);
 font-size: 0.85rem;
 color: var(--text-secondary);
 }
-/* ===== CLASSIC LUXURY CONTACT SUITE ===== */
+/* ===== CLASSIC LUXURY CONTACT AREA ===== */
 .contact-container {
 display: grid;
 grid-template-columns: 0.95fr 1.25fr;
