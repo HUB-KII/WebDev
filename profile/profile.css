@@ -14,6 +14,14 @@
   --glass-border: rgba(255, 255, 255, 0.09);
 }
 
+.profile {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -229,8 +237,8 @@ section {
 }
 
 #Collaborate-btn {
-  margin-left: 195px;
-  margin-top: -66px;
+  margin-left: 10px;
+  margin-top: 0;
 }
 
 #view-projects-btn {
@@ -754,41 +762,112 @@ color: var(--neon-blue);
 text-shadow: 0 0 14px rgba(8, 217, 214, 0.85);
 }
 /* ===== RESPONSIVE MOBILE LAYOUT ===== */
+
 @media (max-width: 860px) {
-header {
-top: 10px;
-border-radius: 24px;
-flex-direction: column;
-gap: 12px;
-padding: 14px 20px;
+  header {
+    top: 10px;
+    width: 94%;
+    border-radius: 20px;
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 0.8rem;
+  }
+
+  main {
+    padding: 175px 16px 30px;
+  }
+
+  .hero-container,
+  #about,
+  #skills,
+  main > section:nth-of-type(4),
+  .project-grid,
+  .contact-container,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-container h1:nth-of-type(2) {
+    font-size: clamp(2rem, 8vw, 2.7rem);
+    overflow-wrap: anywhere;
+  }
+
+  .hero-container img {
+    grid-column: 1;
+    grid-row: auto;
+    width: min(220px, 75%);
+    height: auto;
+    aspect-ratio: 1;
+    margin: 24px auto 0;
+  }
+
+  #view-projects-btn,
+  #Collaborate-btn {
+    margin: 6px 4px 6px 0;
+  }
+
+  #about {
+    padding: 24px;
+    gap: 24px;
+  }
+
+  .contact-container {
+    padding: 24px 18px;
+  }
+
+  .contact-info h2 {
+    font-size: 2.2rem;
+  }
+
+  .contact-form-container {
+    padding: 24px 18px;
+  }
+
+  .main-testimonial {
+    padding: 24px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
 }
-main {
-padding-top: 175px;
-}
-.hero-container,
-#about,
-#skills,
-main > section:nth-of-type(4),
-.project-grid,
-.contact-container,
-.form-grid {
-grid-template-columns: 1fr;
-}
-.contact-container {
-padding: 32px 22px;
-}
-.hero-container img {
-grid-column: 1;
-grid-row: auto;
-width: 220px;
-height: 220px;
-margin-top: 24px;
-}
-#Collaborate-btn {
-margin-left: 0;
-margin-top: 0;
-}
-.hero-container h1:nth-of-type(2) {
-font-size: 2.7rem;
-}
+
+@media (max-width: 480px) {
+  main {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .nav-links {
+    gap: 9px;
+  }
+
+  .nav-links a {
+    font-size: 0.72rem;
+  }
+
+  .hero-container h1:nth-of-type(2) {
+    font-size: 2rem;
+  }
+
+  #skills > h1,
+  main > section:nth-of-type(4) h2,
+  .testimonial-title {
+    font-size: 1.8rem;
+  }
+
+  .card-buttons {
+    flex-wrap: wrap;
+  }
 }
