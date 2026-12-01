@@ -187,7 +187,8 @@ section {
 
 .hero-container h1:first-of-type {
   grid-column: 1;
-  font-size: 1.65rem;
+  font-size: 1.4rem;
+  margin-bottom: -18px;
   font-weight: 700;
   color: #ffffff;
 }
@@ -197,9 +198,9 @@ section {
   font-family: 'Syne', sans-serif;
   font-size: 3.9rem;
   font-weight: 800;
-  line-height: 1.08;
+  line-height: 1;
   letter-spacing: -1px;
-  margin: 6px 0 18px;
+  margin: 0 0 18px;
   background: linear-gradient(90deg, var(--neon-crimson), #ff6b8b, var(--neon-blue));
   background-size: 200% auto;
   -webkit-background-clip: text;
